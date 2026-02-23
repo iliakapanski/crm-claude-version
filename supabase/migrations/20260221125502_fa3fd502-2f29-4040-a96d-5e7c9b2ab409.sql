@@ -1,0 +1,1 @@
+ALTER TABLE public.orders ADD COLUMN constructor_accepted_at timestamp with time zone DEFAULT NULL;

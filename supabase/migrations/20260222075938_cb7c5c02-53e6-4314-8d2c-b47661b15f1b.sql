@@ -1,0 +1,1 @@
+ALTER TABLE public.orders ADD COLUMN supply_accepted_at timestamptz DEFAULT NULL;

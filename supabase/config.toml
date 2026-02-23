@@ -1,0 +1,7 @@
+project_id = "wzpdduopxrofxwzyrnqm"
+
+[functions.notify-new-order]
+verify_jwt = false
+
+[functions.trigger-notify]
+verify_jwt = false
